@@ -10,7 +10,7 @@ Welcome to the cryptomeetup-portal wiki!
 - New Telegram Group Link
 
 ## Third Party Project
-http://fiddle.jshell.net/atpsjzwc/11/show/light/ by frankwei
+- http://fiddle.jshell.net/atpsjzwc/11/show/light/ by frankwei
 
 欢迎来到 币聚 中文维基！
 
@@ -26,4 +26,4 @@ http://fiddle.jshell.net/atpsjzwc/11/show/light/ by frankwei
 ## 第三方项目
 币聚是完全开源的区块链项目，这代表我们的代码有很多社区开发者贡献而成。
 以下是我们的一些社区开发者开发的基于 Cryptomeetup Token 的应用。
-http://fiddle.jshell.net/atpsjzwc/11/show/light/ by frankwei
+- http://fiddle.jshell.net/atpsjzwc/11/show/light/ by frankwei
