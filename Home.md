@@ -1,6 +1,13 @@
 Welcome to the cryptomeetup-portal wiki!
 
 ## Weekly Release 
+
+2nd Week 
+10.28 - 11.03
+- New Gameplay, add Timer && Pot
+- Scatter Plugin Backward Compatibility
+- Add Token Page, you can stake to claim game profit
+
 1st Week 
 10.21 - 10.27
 - Mobile Device Support
